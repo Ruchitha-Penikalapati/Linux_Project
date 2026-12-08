@@ -1,0 +1,7 @@
+file viewing commands 
+cat 
+less
+more
+head
+tail
+
